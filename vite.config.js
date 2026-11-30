@@ -3,6 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  // Relative asset paths allow deployment to a GitHub Pages project repository.
-  base: './',
+  base: '/Portfolio/',
 })
